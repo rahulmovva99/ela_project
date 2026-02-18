@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELA Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&family=Chomsky&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <section id="landing-page">
+        <!-- Hero Section -->
+        <header class="lp-header">
+            <div class="lp-logo">ELA Project</div>
+            <nav class="lp-nav">
+                <a href="#lp-hero">Home</a>
+                <a href="#lp-process">Evolution</a>
+                <a href="#lp-stats">Impact</a>
+                <a href="#lp-cases">Precedents</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Why Police Brutality Is Higher in the United States than other countries</h1>
+                <p class="hero-description">
+                    Police violence in the United States happens at much higher rates than in other wealthy countries.
+                    Compared to places like Germany and Canada, American police kill a lot more people. The U.S. police
+                    killing rate is about 40 times higher than Germany’s and four times higher than Canada’s. When
+                    looking at victims, the percentage of black people are killed at a much higher rate. The overall
+                    murder rate in the U.S. is also around 25 times higher than in other big nations.
+                </p>
+                <button id="continue-btn" class="cta-button">Explore the Artifacts</button>
+            </div>
+        </header>
+
+        <!-- Process Section: The Main Reasons -->
+        <section class="process-section">
+            <h2>The Main Reasons</h2>
+            <div class="process-container">
+                <div class="process-step">
+                    <div class="step-icon">⚠️</div>
+                    <h3>The “Danger Imperative”</h3>
+                    <p>America has legal gun laws, meaning officers are trained that every encounter could be life or
+                        death. Because the suspect might have a gun, the police officer has to act on instinct and worry
+                        about their survival. Officers are encouraged to take control quickly and sometimes use force
+                        early in an encounter. Courts often support officers if they say they shot from self defense.
+                    </p>
+                </div>
+                <div class="step-arrow">➔</div>
+                <div class="process-step">
+                    <div class="step-icon">🛡️</div>
+                    <h3>Legal Barriers</h3>
+                    <p>Qualified immunity makes it so that a police officer has to violate clearly established rights
+                        for
+                        them to get convicted, which makes winning a lawsuit against a police officer extremely
+                        difficult. Courts also normally give police officers more grace than other people because of
+                        their intense job.</p>
+                </div>
+                <div class="step-arrow">➔</div>
+                <div class="process-step">
+                    <div class="step-icon">🚫</div>
+                    <h3>Weak Accountability Systems</h3>
+                    <p>Civilian review boards are supposed to look over police departments, but many of them don’t
+                        actually do anything. They can't tell an officer what they do wrong directly and instead have to
+                        file a complaint to the department. The complaints normally don’t lead to anything, and the
+                        issue is normally ignored.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Statistics Section -->
+        <section class="stats-section">
+            <h2>The Scale of the Problem</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>25x Higher</h3>
+                    <p>Overall murder rate vs other big nations.</p>
+                </div>
+                <div class="stat-card">
+                    <h3>40x Germany</h3>
+                    <p>US police killing rate compared to Germany's.</p>
+                </div>
+                <div class="stat-card">
+                    <h3>4x Canada</h3>
+                    <p>US police killing rate compared to Canada's.</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Racial Injustice</h3>
+                    <p>Black people are killed at a much higher rate.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies Section: Bigger Structural Issues -->
+        <section class="case-studies-section">
+            <h2>Bigger Structural Issues</h2>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <h3>Gun Usage</h3>
+                    <p class="case-desc">
+                        The U.S. has the most gun usage out of the major wealthy countries.
+                    </p>
+                </div>
+                <div class="case-card">
+                    <h3>Lack of Training</h3>
+                    <p class="case-desc">
+                        Police are sometimes asked to handle situations they are not trained in.
+                    </p>
+                </div>
+                <div class="case-card">
+                    <h3>Lack of Consequences</h3>
+                    <p class="case-desc">
+                        Police are often pardoned from their mistakes and don’t learn their lessons.
+                    </p>
+                </div>
+                <div class="case-card" style="grid-column: 1 / -1;">
+                    <h3>Racial Discrimination</h3>
+                    <p class="case-desc">
+                        The U.S. is extremely racist compared to other countries and that is the cause of a lot of
+                        police brutality cases.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <div id="app-container" style="display: none;">
+        <header>
+            <h1>ELA Project</h1>
+            <nav>
+                <button class="tab-btn active" data-tab="diary">Diary Entry</button>
+                <button class="tab-btn" data-tab="timeline">Timeline</button>
+                <button class="tab-btn" data-tab="newspaper">Newspaper Front Page</button>
+                <button class="tab-btn" data-tab="crossword">Crossword Puzzle</button>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Diary Entry Section -->
+            <section id="diary" class="tab-content active">
+                <div class="diary-container">
+                    <div class="diary-paper">
+                        <div class="diary-header">
+                            <span class="diary-date">2/15/26</span>
+                            <h2>Dear Diary,</h2>
+                        </div>
+                        <div class="diary-content">
+                            <p>
+                                My friend’s dad recently died from police brutality, even though he was unarmed and
+                                didn’t do anything wrong.
+                                He used to make a lot of jokes and be very talkative, but it has been 3 months now and
+                                he is still always very quiet and doesn’t laugh much at all.
+                            </p>
+                            <p>
+                                One time when a cop car drove past the school, I saw him get nervous and look mad at the
+                                same time.
+                                I asked him if he was okay and he responded, “Every time I see a police car I get
+                                furious and scared at the same time.”
+                            </p>
+                            <p>
+                                He explained how his mom filed a complaint against the police officer, but the officer
+                                just
+                                claimed that his dad had a gun and was going to shoot him.
+                                My friend also thinks that the police officer was definitely racist because there is a
+                                history of the same officer arresting a black man for no reason.
+                            </p>
+                            <p>
+                                I hope that my friend gets better one day, but I know he will always hate the police.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline Section -->
+            <section id="timeline" class="tab-content">
+                <div class="timeline-container">
+                    <h2>The History of Police Brutality</h2>
+                    <div class="timeline">
+                        <!-- Key Incidents 1960s -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">1965: Watts Rebellion</div>
+                            <div class="timeline-content">
+                                <h3>The Spark</h3>
+                                <p>A traffic stop in Los Angeles became a 6 day protest for black rights and equality
+                                    against police.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">1967: The Long Hot Summer</div>
+                            <div class="timeline-content">
+                                <h3>Aggressive Behavior</h3>
+                                <p>Police was being very aggressive to protesters even though it is a constitutional
+                                    right to protest.</p>
+                            </div>
+                        </div>
+
+                        <!-- 1990s -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">1991: Rodney King</div>
+                            <div class="timeline-content">
+                                <h3>Caught on Tape</h3>
+                                <p>The brutal beating of Rodney King by LAPD officers is caught on video. This started
+                                    many riots and protests.</p>
+                            </div>
+                        </div>
+
+                        <!-- 2000s -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2014: Ferguson</div>
+                            <div class="timeline-content">
+                                <h3>Black Lives Matter</h3>
+                                <p>The shooting of Michael Brown in Ferguson, the protests for body cameras started.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">2015: Freddie Gray</div>
+                            <div class="timeline-content">
+                                <h3>Custody Deaths</h3>
+                                <p>Freddie Gray dies from spinal injuries from bad driving in a police van.</p>
+                            </div>
+                        </div>
+
+                        <!-- Modern Era -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2020: George Floyd</div>
+                            <div class="timeline-content">
+                                <h3>Big Protests</h3>
+                                <p>George Floyd was killed by police in Minneapolis, igniting the largest protests in US
+                                    history and made the U.S. start to get better.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">2023: Tyre Nichols</div>
+                            <div class="timeline-content">
+                                <h3>Continues Brutality</h3>
+                                <p>Tyre Nicholas and countless others still suffer from police brutality today, and we
+                                    are still trying to fix police brutality today.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Newspaper Section -->
+            <section id="newspaper" class="tab-content">
+                <div class="newspaper-container">
+                    <header class="paper-header">
+                        <h1 class="paper-logo">The New York Times</h1>
+                        <div class="paper-date">February 20, 1961</div>
+                    </header>
+                    <div class="paper-content">
+                        <article class="lead-story">
+                            <h2>SUPREME COURT: MONROE V. PAPE</h2>
+                            <div class="img-placeholder">
+                                <img src="police.png" alt="US Supreme Court Building in 1961"
+                                    style="width: 100%; height: auto; filter: grayscale(100%) contrast(1.2);">
+                            </div>
+                            <p class="dateline"><strong>February 20, 1961</strong></p>
+                            <p>The Supreme Court made an important decision that changed civil rights in America for
+                                years to
+                                come. The decision was about the case, Monroe v. Pape. The court said that people have
+                                the
+                                right to take officials to court if their civil rights are not respected. The Supreme
+                                Court
+                                is saying that people can sue officials, like police officers, just like they would to
+                                anyone else.</p>
+                            <p>The decision was almost unanimous at 8-1 in favor of Monroe. The Civil Rights Act of 1871
+                                was
+                                the law that helped carry out the decision of the supreme court and make sure that it
+                                was
+                                enforced around the country.</p>
+                            <p>Justice William O. Douglas was writing for the majority opinion. He made it very clear
+                                that
+                                the protections from the government are different from others. He said because what the
+                                police officers did was unjust search and seizure, the people would have the right to
+                                take
+                                them to court. To sum it up, he was essentially saying that police are not above the
+                                law,
+                                and deserved to be punished when they make mistakes.</p>
+                            <h3>The Raid on the Monroe Home</h3>
+                            <p>The background of the case is that police went into Monroe’s house and searched it
+                                without a
+                                warrant. The police officers made James Monroe and his family get out of bed they had to
+                                stand in the living room naked. The police officers looked around the house and
+                                interrogated
+                                the family.</p>
+                            <p>Mr. Monroe was taken to a police station and he was asked questions for hours. Monroe was
+                                not
+                                allowed to talk to anyone except for the police or get a lawyer when he was being
+                                questioned, which is not allowed. After a long time Monroe was finally released and not
+                                charged with any crimes.</p>
+                            <h3>Similar Cases</h3>
+                            <p>Justice Felix Frankfurter had a dissenting opinion and was the only person who did not
+                                agree
+                                with the majority. He was worried that people would start filing too many lawsuits, and
+                                it
+                                would be too much work for the courts.</p>
+                            <p>Overall, this decision is great progress towards equality across the country.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Crossword Section -->
+            <section id="crossword" class="tab-content">
+                <div class="crossword-container">
+
+                    <div class="game-area">
+                        <div class="crossword-grid" id="crossword-grid">
+                            <!-- Grid generated by JS -->
+                        </div>
+                        <div class="clues">
+                            <div class="clue-column">
+                                <h3>Across</h3>
+                                <ul id="across-clues">
+                                    <!-- Clues generated by JS -->
+                                </ul>
+                            </div>
+                            <div class="clue-column">
+                                <h3>Down</h3>
+                                <ul id="down-clues">
+                                    <!-- Clues generated by JS -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="check-puzzle" class="action-btn">Check Answers</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
