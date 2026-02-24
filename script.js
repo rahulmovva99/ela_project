@@ -1,3 +1,15 @@
+const splashScreen = document.getElementById('splash-screen');
+const splashContinueBtn = document.getElementById('splash-continue-btn');
+
+if (splashContinueBtn) {
+    splashContinueBtn.addEventListener('click', () => {
+        splashScreen.classList.add('fade-out');
+        setTimeout(() => {
+            splashScreen.style.display = 'none';
+        }, 800); // Matches transition duration
+    });
+}
+
 // --- Landing Page Logic ---
 const landingPage = document.getElementById('landing-page');
 const appContainer = document.getElementById('app-container');
